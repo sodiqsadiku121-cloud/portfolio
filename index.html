@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Sodiq Sadiku | Web Developer in Training</title>
+    <meta name="description" content="Portfolio of Sodiq Sadiku, a student and aspiring web developer building clean, responsive websites with HTML, CSS and JavaScript.">
+
+    <!-- Link preview (WhatsApp, LinkedIn, X, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sodiq Sadiku | Web Developer in Training">
+    <meta property="og:description" content="Student and aspiring web developer building clean, responsive websites.">
+    <meta property="og:image" content="https://bright-granita-11ffa3.netlify.app/images/profile.jpg.jpeg">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Tab icon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%232878f0%22/><text x=%2250%22 y=%2272%22 font-size=%2272%22 font-weight=%22700%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22>S</text></svg>">
+
+    <!-- Fonts & icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <a href="#home" class="logo">Sodiq<span>.</span></a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="theme-toggle" class="theme-toggle" type="button">🌙 Dark Mode</button>
+    <button id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-tag">WEB DEVELOPER IN TRAINING</p>
+
+            <h1>Hi, I'm <span>Sodiq.</span> I build clean, responsive websites.</h1>
+
+            <h2>Student · Entrepreneur · Aspiring web developer</h2>
+
+            <p class="hero-description">
+                I'm learning web development by building real projects with
+                HTML, CSS and JavaScript. I'm curious, hands-on, and always
+                improving, and I'm open to opportunities to learn and contribute.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="hero-button">View my projects</a>
+                <a href="Sodiq_Babatunde_Sadiku_CV.pdf" download class="hero-cv-button">
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg.jpeg" alt="Photo of Sodiq" class="profile-photo">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+        <div class="section-heading">
+            <span>ABOUT</span>
+            <h2>About me</h2>
+        </div>
+
+        <div class="about-card">
+            <h3>A bit about me</h3>
+            <p>
+                I'm Sodiq, also known as Huncho: a student, entrepreneur and
+                aspiring web developer. I'm passionate about technology,
+                creativity, business, and building things that are genuinely useful.
+            </p>
+            <p>
+                I'm constantly learning and turning ideas into working projects,
+                one site at a time.
+            </p>
+
+            <h4>Interests</h4>
+            <ul class="chips">
+                <li>Technology</li>
+                <li>Web development</li>
+                <li>Business &amp; entrepreneurship</li>
+                <li>Learning</li>
+                <li>Personal growth</li>
+                <li>Innovation</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects-section">
+        <div class="section-heading">
+            <span>WORK</span>
+            <h2>Projects</h2>
+            <p>Things I've built while learning.</p>
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    The site you're on now. A responsive portfolio with a
+                    light/dark theme, a working contact form and a clean layout
+                    that adapts to phones and desktops.
+                </p>
+                <span class="project-label">HTML</span>
+                <span class="project-label">CSS</span>
+                <span class="project-label">JavaScript</span>
+                <!-- When you're ready, add: <a class="project-link" href="YOUR-GITHUB-LINK">View code →</a> -->
+            </article>
+
+            <article class="project-card">
+                <h3>Shopping Calculator</h3>
+                <p>
+                    A simple calculator that makes shopping calculations
+                    quicker and easier.
+                </p>
+                <span class="project-label">JavaScript</span>
+                <!-- Add a live link or GitHub link here: <a class="project-link" href="YOUR-LINK">View project →</a> -->
+            </article>
+
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+        <div class="section-heading">
+            <span>SKILLS</span>
+            <h2>Skills &amp; learning</h2>
+            <p>What I use now, and what I'm working on next.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Working with</h3>
+                <ul class="chips">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Responsive layouts</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Learning</h3>
+                <ul class="chips">
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3>Strengths</h3>
+                <ul class="chips">
+                    <li>Creative thinking</li>
+                    <li>Problem solving</li>
+                    <li>Entrepreneurship</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <div class="section-heading">
+            <span>CONTACT</span>
+            <h2>Get in touch</h2>
+            <p>Have a question or an opportunity? I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-card">
+            <!-- Works automatically when the site is hosted on Netlify -->
+            <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                
+                <input type="hidden" name="form-name" value="contact">
+                <p class="sr-only">
+                    <label>Don't fill this out: <input name="bot-field"></label>
+                </p>
+            
+
+                <label class="sr-only" for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label class="sr-only" for="email">Your email</label>
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                <label class="sr-only" for="message">Your message</label>
+                <textarea id="message" name="message" placeholder="Write your message..." rows="5" required></textarea>
+                <button type="submit">Send message</button>
+                <p id="form-status" class="form-status" role="status"></p>
+
+            </form>
+
+            <div class="social-links">
+                <!-- Add your email here: <a href="mailto:you@example.com"><i class="fa-solid fa-envelope"></i> Email</a> -->
+                <a href="https://www.instagram.com/huncho.jnr001/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+                <a href="https://x.com/hunchotakes001" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-x-twitter"></i> X (Twitter)
+                </a>
+                <a href="https://www.linkedin.com/in/sodiq-sadiku-2ab07a456" target="_blank" rel="noopener">
+    <i class="fa-brands fa-linkedin"></i> LinkedIn
+</a>
+
+                <a href="https://wa.me/2349063765414" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h3>Sodiq<span>.</span></h3>
+    <p>Learning. Building. Becoming.</p>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <p class="copyright">© <span id="year"></span> Sodiq Sadiku. ALL rights reserved.</p>
+</footer>
+
+<button id="back-to-top" type="button" title="Back to top" aria-label="Back to top">↑</button>
+
+<script>
+   const body = document.body;
+
+// ---------- Theme toggle ----------
+const themeButton = document.getElementById("theme-toggle");
+
+function setTheme(mode) {
+    body.classList.toggle("dark-mode", mode === "dark");
+    themeButton.textContent = mode === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
+    try { localStorage.setItem("theme", mode); } catch (e) {}
+}
+
+let saved = null;
+try { saved = localStorage.getItem("theme"); } catch (e) {}
+const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+setTheme(saved || (prefersDark ? "dark" : "light"));
+
+themeButton.addEventListener("click", function () {
+    setTheme(body.classList.contains("dark-mode") ? "light" : "dark");
+});
+
+// ---------- Footer year ----------
+const yearEl = document.getElementById("year");
+if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+}
+
+// ---------- Mobile menu ----------
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.innerHTML = isOpen ? "&#10005;" : "&#9776;";
+});
+
+navLinks.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = "&#9776;";
+    });
+});
+
+// ---------- Highlight current section ----------
+const sections = document.querySelectorAll("main section[id]");
+const links = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", function () {
+    let current = "";
+
+    sections.forEach(function (section) {
+        if (window.scrollY >= section.offsetTop - 120) {
+            current = section.id;
+        }
+    });
+
+    links.forEach(function (link) {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+    });
+});
+
+// ---------- Back to top ----------
+const topButton = document.getElementById("back-to-top");
+
+window.addEventListener("scroll", function () {
+    topButton.style.display = window.scrollY > 300 ? "block" : "none";
+});
+
+topButton.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+});
+// ---------- Fade in on scroll ----------
+const revealItems = document.querySelectorAll(
+    ".section-heading, .about-card, .project-card, .skill-card, .contact-card"
+);
+
+const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.15 });
+
+revealItems.forEach(function (item) {
+    item.classList.add("reveal");
+    observer.observe(item);
+});
+
+// ---------- Contact form ----------
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
+
+contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const submitButton = contactForm.querySelector("button[type='submit']");
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+    formStatus.className = "form-status";
+    formStatus.textContent = "";
+
+    const data = new URLSearchParams(new FormData(contactForm)).toString();
+
+    fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: data
+    })
+        .then(function (response) {
+            if (!response.ok) {
+                throw new Error("Request failed");
+            }
+            formStatus.textContent = "Message sent! Thanks, I'll get back to you soon.";
+            formStatus.classList.add("success");
+            contactForm.reset();
+        })
+        .catch(function () {
+            formStatus.textContent = "Something went wrong. Please try again.";
+            formStatus.classList.add("error");
+        })
+        .finally(function () {
+            submitButton.disabled = false;
+            submitButton.textContent = "Send message";
+        });
+});
+
+</script>
+</body>
+</html>
